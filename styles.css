@@ -256,6 +256,39 @@ svg { flex-shrink: 0; }
 .todo-item.done .todo-box { background: #bdd9ae; border-color: #bdd9ae; }
 .todo-box .icon { width: 8px; height: 8px; }
 
+.art-nuvora { background: #e4d4bc; color: #563e30; }
+.nuvora-visual { width: min(310px, 84%); padding: 20px; background: #fff8eb; border: 1px solid #c4ae91; border-radius: 5px; box-shadow: 8px 12px 25px #563e3018; transform: rotate(-3deg) translateY(12px); transition: transform .5s var(--ease); }
+.project-card:hover .nuvora-visual { transform: rotate(0) translateY(7px); }
+.nuvora-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #e4d4bc; }
+.nuvora-header > strong { font: bold 23px Georgia, serif; letter-spacing: -.06em; }
+.nuvora-header > span, .nuvora-display small, .nuvora-footer { font: 7px var(--mono); }
+.nuvora-display { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 16px; }
+.nuvora-display small { letter-spacing: .08em; }
+.nuvora-display strong { display: block; margin-block: 8px 12px; font: 24px/1.1 Georgia, serif; }
+.nuvora-shop { display: inline-flex; align-items: center; gap: 7px; font-size: 8px; }
+.nuvora-shop .icon { width: 12px; height: 12px; }
+.nuvora-bag { width: 85px; flex-shrink: 0; transform: rotate(8deg); }
+.nuvora-footer { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid #e4d4bc; }
+
+.art-school { background: #cbd7e6; color: #344b6b; }
+.school-visual { display: flex; width: min(310px, 84%); border: 1px solid #a4b7cf; border-radius: 7px; overflow: hidden; background: #f4f7fc; box-shadow: 8px 12px 25px #344b6b18; transform: rotate(3deg) translateY(12px); transition: transform .5s var(--ease); }
+.project-card:hover .school-visual { transform: rotate(0) translateY(7px); }
+.school-sidebar { display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 18px 12px; background: #344b6b; color: #e1eaf6; }
+.school-sidebar > span { font: 10px var(--mono); }
+.school-sidebar .icon { width: 16px; height: 16px; }
+.school-dashboard { flex: 1; min-width: 0; padding: 18px; }
+.school-dashboard > small { font: 7px var(--mono); letter-spacing: .08em; }
+.school-dashboard > strong { display: block; margin-block: 6px 14px; font: 20px/1.2 Georgia, serif; }
+.school-stats { display: flex; gap: 8px; }
+.school-stats > span { flex: 1; padding: 9px; background: #e3ebf6; border-radius: 4px; font-size: 8px; }
+.school-stats i { display: block; width: 20px; height: 5px; margin-bottom: 7px; border-radius: 3px; background: #819bbc; }
+.school-chart { display: flex; align-items: end; gap: 10px; height: 54px; margin-top: 14px; border-bottom: 1px solid #cbd7e6; }
+.school-chart i { flex: 1; height: 45%; background: #8ca8cc; border-radius: 3px 3px 0 0; }
+.school-chart i:nth-child(2n) { height: 75%; background: #5878a2; }
+.school-chart i:nth-child(3n) { height: 95%; }
+.school-caption { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font: 7px var(--mono); }
+.school-caption .icon { width: 12px; height: 12px; }
+
 .about-section { background: var(--surface); }
 .about-layout { display: grid; grid-template-columns: .85fr 1.25fr; gap: 100px; align-items: start; }
 .about-copy p { color: var(--soft); font-size: 14px; line-height: 1.9; margin-top: 22px; }

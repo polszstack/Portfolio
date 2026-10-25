@@ -88,6 +88,18 @@ if (!window.Vue) {
             description: 'A focused task manager to bring a little order to your day. Fully typed and responsive.',
             tags: ['Next.js', 'React', 'TypeScript'],
             link: 'https://todo-list-app-seven-chi-94.vercel.app/', github: 'https://github.com/polszstack/Todo-List'
+          },
+          {
+            id: 6, title: 'Nuvora', category: 'fullstack', art: 'nuvora', artLabel: 'A storefront built for discovery',
+            description: 'A full-stack ecommerce website with a product catalog, customer accounts, and an admin dashboard for managing products. Built with Next.js and a MySQL-backed Prisma data layer.',
+            tags: ['Next.js', 'React', 'TypeScript', 'Prisma', 'MySQL'],
+            link: 'https://nuvora-6xk9.vercel.app/', github: 'https://github.com/polszstack/Nuvora'
+          },
+          {
+            id: 7, title: 'SMS Monitoring Department', category: 'fullstack', art: 'school', artLabel: 'Capstone project / School management',
+            description: 'A school management web application developed as a capstone project. Built with PHP, vanilla JavaScript, Tailwind CSS, and MySQL.',
+            tags: ['PHP', 'Vanilla JavaScript', 'Tailwind CSS', 'MySQL'],
+            link: 'https://monitoring.bcp-sms.com/', github: 'https://github.com/xAndr1e/SchoolManagement'
           }
         ],
         journey: [

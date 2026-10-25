@@ -41,6 +41,8 @@ The technologies I work with include:
 | Quiz Bee | A multi-category quiz with dynamically loaded questions and score tracking. | Vue.js, TypeScript | [Open demo](https://polszstack.github.io/Quiz-Bee/) | [View source](https://github.com/polszstack/Quiz-Bee) |
 | Photo Booth | A photo booth app for taking, filtering, and sharing pictures. | Vue.js, Express.js, TypeScript | [Open demo](https://photo-booth-clean.vercel.app/) | [View source](https://github.com/polszstack/Photo-Booth) |
 | Todo List | A responsive, fully typed task-list app. | Next.js, React, TypeScript | [Open demo](https://todo-list-app-seven-chi-94.vercel.app/) | [View source](https://github.com/polszstack/Todo-List) |
+| Nuvora | An ecommerce website with a product catalog, customer accounts, and an admin dashboard for product management. | Next.js, React, TypeScript, Prisma, MySQL | [Open demo](https://nuvora-6xk9.vercel.app/) | [View source](https://github.com/polszstack/Nuvora) |
+| SMS Monitoring Department (Capstone) | A school management web application developed as a capstone project. | PHP, Vanilla JavaScript, Tailwind CSS, MySQL | [Open demo](https://monitoring.bcp-sms.com/) | [View source](https://github.com/xAndr1e/SchoolManagement) |
 
 ## Contact
 
