@@ -6,11 +6,11 @@ A responsive, single-page portfolio built with **Vue 3** and **custom CSS**. It 
 
 [View the portfolio](https://polszstack.github.io/Portfolio/)
 
-The page takes the form of a developer's field journal: oversized editorial typography, handwritten-style accents, a staggered project gallery, a notebook-style learning timeline, and numbered sections. A floating chapter navigator follows your position as you explore. Dark graphite and mint colors are paired with a persistent light-mode option, subtle motion, and responsive layouts. The animated developer workspace, project filters, categorized technology lists, and contact links remain interactive. Project artwork is an illustrative UI concept rather than a screenshot of the live app.
+The page takes the form of a developer's field journal: oversized editorial typography, handwritten-style accents, a staggered project gallery, a notebook-style learning timeline, and numbered sections. A floating chapter navigator follows your position as you explore. Dark graphite and mint colors are paired with a persistent light-mode option, subtle motion, and responsive layouts. The animated developer workspace, project filters, categorized technology lists, and contact links remain interactive. Project cards use screenshots stored in `project_screenshot/`.
 
 ## Technology
 
-The portfolio uses Vue 3 for interactive elements and custom CSS for layout and styling. There is no build step. Vue and Google Fonts load from their CDNs; icons and project illustrations are local SVG and CSS.
+The portfolio uses Vue 3 for interactive elements and custom CSS for layout and styling. There is no build step. Vue and Google Fonts load from their CDNs; icons are inline SVG, and project screenshots are local PNGs.
 
 - `index.html` — semantic page structure and Vue templates
 - `styles.css` — dark/light themes, responsive layouts, and animations
@@ -40,9 +40,8 @@ The technologies I work with include:
 | Music Player | Plays dynamically loaded tracks with playlist support and audio controls. | JavaScript, HTML, Audio API | [Open demo](https://polszstack.github.io/Music-Player/) | [View source](https://github.com/polszstack/Music-Player) |
 | Quiz Bee | A multi-category quiz with dynamically loaded questions and score tracking. | Vue.js, TypeScript | [Open demo](https://polszstack.github.io/Quiz-Bee/) | [View source](https://github.com/polszstack/Quiz-Bee) |
 | Photo Booth | A photo booth app for taking, filtering, and sharing pictures. | Vue.js, Express.js, TypeScript | [Open demo](https://photo-booth-clean.vercel.app/) | [View source](https://github.com/polszstack/Photo-Booth) |
-| Todo List | A responsive, fully typed task-list app. | Next.js, React, TypeScript | [Open demo](https://todo-list-app-seven-chi-94.vercel.app/) | [View source](https://github.com/polszstack/Todo-List) |
 | Nuvora | An ecommerce website with a product catalog, customer accounts, and an admin dashboard for product management. | Next.js, React, TypeScript, Prisma, MySQL | [Open demo](https://nuvora-6xk9.vercel.app/) | [View source](https://github.com/polszstack/Nuvora) |
-| SMS Monitoring Department (Capstone) | A school management web application developed as a capstone project. | PHP, Vanilla JavaScript, Tailwind CSS, MySQL | [Open demo](https://monitoring.bcp-sms.com/) | [View source](https://github.com/xAndr1e/SchoolManagement) |
+| Logo Master | A responsive logo-guessing game with timed rounds, clues, and difficulty levels. | React, JavaScript, Logo.dev | [Open demo](https://polszstack.github.io/Logo-Master/) | [View source](https://github.com/polszstack/Logo-Master) |
 
 ## Contact
 

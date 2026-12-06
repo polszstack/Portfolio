@@ -4,8 +4,52 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="John Paul Corre is a full-stack developer from Manila, building thoughtful web experiences with PHP, Vue, TypeScript and Python. Explore projects and get in touch." />
+  <meta name="author" content="John Paul Corre" />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#101312" />
+  <link rel="canonical" href="https://polszstack.github.io/Portfolio/" />
   <title>John Paul Corre — Full-Stack Developer</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_PH" />
+  <meta property="og:site_name" content="John Paul Corre — Portfolio" />
+  <meta property="og:title" content="John Paul Corre — Full-Stack Developer" />
+  <meta property="og:description" content="Full-stack developer in Manila building thoughtful web experiences with PHP, Vue, TypeScript and Python. Explore projects and get in touch." />
+  <meta property="og:url" content="https://polszstack.github.io/Portfolio/" />
+  <meta property="og:image" content="https://polszstack.github.io/Portfolio/portfolio-preview.jpg" />
+  <meta property="og:image:secure_url" content="https://polszstack.github.io/Portfolio/portfolio-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="John Paul Corre, full-stack developer based in Manila" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="John Paul Corre — Full-Stack Developer" />
+  <meta name="twitter:description" content="Full-stack developer in Manila building thoughtful web experiences with PHP, Vue, TypeScript and Python." />
+  <meta name="twitter:image" content="https://polszstack.github.io/Portfolio/portfolio-preview.jpg" />
+  <meta name="twitter:image:alt" content="John Paul Corre, full-stack developer based in Manila" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "John Paul Corre",
+      "url": "https://polszstack.github.io/Portfolio/",
+      "image": "https://polszstack.github.io/Portfolio/profile.jpg",
+      "jobTitle": "Full-Stack Developer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manila",
+        "addressCountry": "PH"
+      },
+      "sameAs": [
+        "https://github.com/polszstack",
+        "https://www.linkedin.com/in/john-paul-daiz-corre-504006398/",
+        "https://www.freecodecamp.org/polsz"
+      ],
+      "knowsAbout": ["PHP", "JavaScript", "TypeScript", "Python", "Vue.js", "Next.js", "FastAPI", "MySQL"]
+    }
+  </script>
   <script>
     try {
       const savedTheme = localStorage.getItem('corre-theme');
@@ -114,17 +158,8 @@
           <span class="project-count" role="status">{{ filteredProjects.length.toString().padStart(2, '0') }} projects / built with curiosity</span>
         </div>
         <transition-group name="project" tag="div" class="project-grid">
-          <article v-for="project in filteredProjects" :key="project.id" class="project-card" :class="'project-' + project.art">
-            <div class="project-art" :class="'art-' + project.art" aria-hidden="true">
-              <span class="art-label">{{ project.artLabel }}</span><span class="art-concept">UI concept</span>
-              <div v-if="project.art === 'weather'" class="weather-visual"><div><div class="weather-city">↗ Manila, PH</div><div class="weather-temp">28<sup>°</sup></div><div class="weather-caption">A little sunshine for your day.</div></div><div class="weather-icon"><div class="weather-sun"></div><div class="weather-cloud"></div></div></div>
-              <div v-else-if="project.art === 'music'" class="music-visual"><div class="vinyl"></div><div class="music-info"><small>PRESS PLAY. TUNE OUT.</small><strong>In the flow.</strong><div class="waveform"><i v-for="(height, n) in waveHeights" :key="n" :style="{'--bar': height + 'px', '--delay': (n * -.13) + 's'}"></i></div><div class="music-track"></div></div></div>
-              <div v-else-if="project.art === 'quiz'" class="quiz-visual"><small>THE NEXT CHALLENGE</small><strong>Stay curious.</strong><div class="quiz-answer">Keep on learning <ui-icon name="check"></ui-icon></div></div>
-              <div v-else-if="project.art === 'photo'" class="photo-visual"><div class="photo-strip"><i></i><i></i><i></i></div><div class="photo-strip"><i></i><i></i><i></i></div></div>
-              <div v-else-if="project.art === 'nuvora'" class="nuvora-visual"><div class="nuvora-header"><strong>nuvora.</strong><span>SHOP / EXPLORE</span></div><div class="nuvora-display"><div><small>EVERYDAY FINDS</small><strong>Something<br />just for you.</strong><span class="nuvora-shop">Explore collection <ui-icon name="arrow-up-right"></ui-icon></span></div><svg class="nuvora-bag" viewBox="0 0 100 120" fill="none"><path d="M18 37h64l8 72H10l8-72Z" fill="#b57750"/><path d="M34 43V27a16 16 0 0 1 32 0v16" stroke="#563e30" stroke-width="5" stroke-linecap="round"/><path d="M20 45 14 104h72" stroke="#d49b73" stroke-width="3"/><text x="50" y="84" text-anchor="middle" fill="#fff8eb" font-family="Georgia, serif" font-size="30">n.</text></svg></div><div class="nuvora-footer"><span>Thoughtful picks.</span><span>A little everyday joy.</span></div></div>
-              <div v-else-if="project.art === 'school'" class="school-visual"><div class="school-sidebar"><span>SMS</span><ui-icon name="panel"></ui-icon><ui-icon name="layers"></ui-icon><ui-icon name="code"></ui-icon></div><div class="school-dashboard"><small>CAPSTONE PROJECT</small><strong>School overview</strong><div class="school-stats"><span><i></i>Students</span><span><i></i>Faculty</span></div><div class="school-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="school-caption"><span>Connected. Organized.</span><ui-icon name="check"></ui-icon></div></div></div>
-              <div v-else class="todo-visual"><strong>Make room for what matters.</strong><div class="todo-item done"><span class="todo-box"><ui-icon name="check"></ui-icon></span>Start with an idea</div><div class="todo-item done"><span class="todo-box"><ui-icon name="check"></ui-icon></span>Build something useful</div><div class="todo-item"><span class="todo-box"></span>Keep making it better</div></div>
-            </div>
+          <article v-for="project in filteredProjects" :key="project.id" class="project-card">
+            <div class="project-art"><img class="project-screenshot" :src="project.screenshot" :alt="project.title + ' screenshot'" loading="lazy" /></div>
             <div class="project-body">
               <div class="project-title-row"><h3>{{ project.title }}</h3><span class="project-number">{{ project.id.toString().padStart(2, '0') }} ↗</span></div>
               <p>{{ project.description }}</p>

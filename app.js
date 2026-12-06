@@ -60,47 +60,41 @@ if (!window.Vue) {
         ],
         projects: [
           {
-            id: 1, title: 'Weather Dashboard', category: 'fullstack', art: 'weather', artLabel: 'A forecast with a fresh perspective',
+            id: 1, title: 'Weather Dashboard', category: 'fullstack', screenshot: 'project_screenshot/weather.png',
             description: 'A weather app powered by live API data, with a PHP proxy to keep keys secure and CSS animations that bring the forecast to life.',
             tags: ['JavaScript', 'PHP', 'Weather API'],
             link: 'https://polszstack.github.io/Weather-WebApp/', github: 'https://github.com/polszstack/Weather-WebApp'
           },
           {
-            id: 2, title: 'Music Player', category: 'frontend', art: 'music', artLabel: 'Your own little listening space',
+            id: 2, title: 'Music Player', category: 'frontend', screenshot: 'project_screenshot/music_player.png',
             description: 'A responsive music player with playlists, dynamic track loading, and intuitive audio controls. Find your rhythm and press play.',
             tags: ['JavaScript', 'HTML', 'Audio API'],
             link: 'https://polszstack.github.io/Music-Player/', github: 'https://github.com/polszstack/Music-Player'
           },
           {
-            id: 3, title: 'Quiz Bee', category: 'frontend', art: 'quiz', artLabel: 'A little friendly competition',
+            id: 3, title: 'Quiz Bee', category: 'frontend', screenshot: 'project_screenshot/quiz_bee.png',
             description: 'A multi-category quiz with dynamic questions and score tracking. Built for curious minds.',
             tags: ['Vue.js', 'TypeScript'],
             link: 'https://polszstack.github.io/Quiz-Bee/', github: 'https://github.com/polszstack/Quiz-Bee'
           },
           {
-            id: 4, title: 'Photo Booth', category: 'fullstack', art: 'photo', artLabel: 'Keep the good moments',
+            id: 4, title: 'Photo Booth', category: 'fullstack', screenshot: 'project_screenshot/photo_booth.png',
             description: 'Snap a photo, find your filter, and share a memory. A full-stack photo booth experience.',
             tags: ['Vue.js', 'Express.js', 'TypeScript'],
             link: 'https://photo-booth-clean.vercel.app/', github: 'https://github.com/polszstack/Photo-Booth'
           },
           {
-            id: 5, title: 'Todo List', category: 'frontend', art: 'todo', artLabel: 'Less noise. More progress.',
-            description: 'A focused task manager to bring a little order to your day. Fully typed and responsive.',
-            tags: ['Next.js', 'React', 'TypeScript'],
-            link: 'https://todo-list-app-seven-chi-94.vercel.app/', github: 'https://github.com/polszstack/Todo-List'
-          },
-          {
-            id: 6, title: 'Nuvora', category: 'fullstack', art: 'nuvora', artLabel: 'A storefront built for discovery',
+            id: 5, title: 'Nuvora', category: 'fullstack', screenshot: 'project_screenshot/nuvora.png',
             description: 'A full-stack ecommerce website with a product catalog, customer accounts, and an admin dashboard for managing products. Built with Next.js and a MySQL-backed Prisma data layer.',
             tags: ['Next.js', 'React', 'TypeScript', 'Prisma', 'MySQL'],
             link: 'https://nuvora-6xk9.vercel.app/', github: 'https://github.com/polszstack/Nuvora'
           },
           {
-            id: 7, title: 'SMS Monitoring Department', category: 'fullstack', art: 'school', artLabel: 'Capstone project / School management',
-            description: 'A school management web application developed as a capstone project. Built with PHP, vanilla JavaScript, Tailwind CSS, and MySQL.',
-            tags: ['PHP', 'Vanilla JavaScript', 'Tailwind CSS', 'MySQL'],
-            link: 'https://monitoring.bcp-sms.com/', github: 'https://github.com/xAndr1e/SchoolManagement'
-          }
+            id: 6, title: 'Logo Master', category: 'frontend', screenshot: 'project_screenshot/logo_master.png',
+            description: 'A responsive logo-guessing game with timed rounds, helpful clues, and difficulty levels.',
+            tags: ['React', 'JavaScript', 'Logo.dev'],
+            link: 'https://polszstack.github.io/Logo-Master/', github: 'https://github.com/polszstack/Logo-Master'
+          },
         ],
         journey: [
           { date: '2022', message: 'Started with the fundamentals: HTML, CSS, and JavaScript.' },
