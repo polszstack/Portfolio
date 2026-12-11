@@ -95,6 +95,12 @@ if (!window.Vue) {
             tags: ['React', 'JavaScript', 'Logo.dev'],
             link: 'https://polszstack.github.io/Logo-Master/', github: 'https://github.com/polszstack/Logo-Master'
           },
+          {
+            id: 7, title: 'Tunify', category: 'frontend', screenshot: 'project_screenshot/tunify.png',
+            description: 'A music guessing game where you listen to song previews, identify tracks, and build a custom mix.',
+            tags: ['React', 'JavaScript', 'HTML', 'CSS'],
+            link: 'https://polszstack.github.io/Tunify/', github: 'https://github.com/polszstack/Tunify'
+          },
         ],
         journey: [
           { date: '2022', message: 'Started with the fundamentals: HTML, CSS, and JavaScript.' },
@@ -113,6 +119,7 @@ if (!window.Vue) {
           ] },
           { title: 'Frameworks', icon: 'layers', items: [
             { name: 'Vue.js', symbol: 'V', tag: 'frontend' },
+            { name: 'React', symbol: 'R', tag: 'frontend' },
             { name: 'Express.js', symbol: 'ex', tag: 'backend' },
             { name: 'Next.js', symbol: 'N', tag: 'full stack' },
             { name: 'FastAPI', symbol: 'F', tag: 'backend' },

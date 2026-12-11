@@ -28,7 +28,7 @@ From the repository directory, run `python -m http.server 4173` and open `http:/
 The technologies I work with include:
 
 - **Languages:** PHP, JavaScript, TypeScript, Python, HTML, CSS
-- **Frameworks and libraries:** Vue.js, Express.js, Next.js, FastAPI
+- **Frameworks and libraries:** Vue.js, React, Express.js, Next.js, FastAPI
 - **Styling:** Tailwind CSS, Bootstrap
 - **Tools and database:** Node.js, MySQL, Git
 
@@ -42,6 +42,7 @@ The technologies I work with include:
 | Photo Booth | A photo booth app for taking, filtering, and sharing pictures. | Vue.js, Express.js, TypeScript | [Open demo](https://photo-booth-clean.vercel.app/) | [View source](https://github.com/polszstack/Photo-Booth) |
 | Nuvora | An ecommerce website with a product catalog, customer accounts, and an admin dashboard for product management. | Next.js, React, TypeScript, Prisma, MySQL | [Open demo](https://nuvora-6xk9.vercel.app/) | [View source](https://github.com/polszstack/Nuvora) |
 | Logo Master | A responsive logo-guessing game with timed rounds, clues, and difficulty levels. | React, JavaScript, Logo.dev | [Open demo](https://polszstack.github.io/Logo-Master/) | [View source](https://github.com/polszstack/Logo-Master) |
+| Tunify | A music guessing game with song previews and custom mixes. | React, JavaScript, HTML, CSS | [Open demo](https://polszstack.github.io/Tunify/) | [View source](https://github.com/polszstack/Tunify) |
 
 ## Contact
 
